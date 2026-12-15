@@ -12,6 +12,7 @@ post to the other's accounts.
 clip.json: {"title": "...", "caption": "... #tags", "when": "2026-10-15T17:15:00-04:00",
             "videos": {"instagram": "https://...", "tiktok": "https://...", "youtube": "https://..."},
             "youtube_category": "27", "ai": false}
+Long-form (the Sunday montage): add "youtube_type": "regularVideo" (any shape, up to 15 min; no #Shorts).
 Needs BUFFER_CLIPS_API_KEY (from the clip Buffer account: Settings → API) and
 network access to api.buffer.com.
 """
@@ -60,8 +61,10 @@ def post(spec, draft):
         meta = {"instagram": {"instagram": {"type": "reel", "shouldShareToFeed": True, "isAiGenerated": spec.get("ai", False)}},
                 "tiktok": {"tiktok": {"title": spec["title"][:90], "isAiGenerated": spec.get("ai", False)}},
                 "youtube": {"youtube": {"title": spec["title"][:100], "categoryId": spec.get("youtube_category", "27"),
-                                        "privacy": "public", "madeForKids": False, "isAiGenerated": spec.get("ai", False)}}}[service]
-        text = spec["caption"] + ("\n\n#Shorts" if service == "youtube" and "#Shorts" not in spec["caption"] else "")
+                                        "privacy": "public", "madeForKids": False, "isAiGenerated": spec.get("ai", False),
+                                        "type": spec.get("youtube_type", "short")}}}[service]
+        short = service == "youtube" and spec.get("youtube_type", "short") == "short"
+        text = spec["caption"] + ("\n\n#Shorts" if short and "#Shorts" not in spec["caption"] else "")
         inp = {"channelId": c["id"], "text": text, "assets": [{"video": {"url": url}}], "metadata": meta,
                "schedulingType": "automatic", "saveToDraft": draft,
                **({"mode": "customScheduled", "dueAt": spec["when"]} if spec.get("when") else {"mode": "addToQueue"})}
