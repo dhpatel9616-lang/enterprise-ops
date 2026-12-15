@@ -255,8 +255,10 @@ over real footage, no voice, one punchline, the product named on the last
 card): TikTok at 12:30 PM and Shorts at 1:00 PM ET. Short and finished
 beats long and abandoned. Five a week, made in the same Social Studio run.
 
-**Instagram stays on the schedule** every day (it stopped after Nov 2). It's
-where the bio link is.
+**Instagram @wadecapitallc is paused** (owner, 2026-12-15: 45 views on 6
+posts, Dec 7–13; YouTube and TikTok carry 98% of views). Post nothing there
+until the owner turns it back on; put the effort into the POV Shorts. The
+clip Instagram @wadecapitalclips is separate and keeps posting.
 
 **What week 1 showed (Oct 14–18, Buffer numbers):** the Global Aggregate
 "two headlines" stories did best (Houthi: 122 Instagram views; diesel: 87

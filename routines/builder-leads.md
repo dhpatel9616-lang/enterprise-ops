@@ -17,6 +17,9 @@ ONLY these skills: build-standards, outreach (and brand-voice for step 3).
    GitHub Actions for failed runs.
 3. PODCAST GUESTS: follow `routines/podcast-guests.md` (owner, 2026-10-21).
    GA EDUCATORS: follow `routines/ga-educators.md` (owner, 2026-11-05).
-4. Write 5–8 lines into this week's Strategy Memo (Notion → Weekly Log):
-   build result, outreach numbers, anything broken, owner actions (click by
-   click). Never include the mailing address.
+4. Put 5–8 lines in this routine's **Last Run Notes** in Notion →
+   Automation Control (never a page in Weekly Log: the owner dropped the
+   separate Builder + Leads memo, 2026-12-15; Sunday's Strategy Memo is the
+   only weekly memo and picks these notes up): build result, outreach
+   numbers, anything broken, owner actions (click by click). Never include
+   the mailing address.
