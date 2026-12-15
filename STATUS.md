@@ -217,5 +217,8 @@ full context. **Read this after CLAUDE.md, before doing anything.** Update it
 - GitHub Actions schedules run hours late; don't read that as failure.
 - The YouTube uploader can't set thumbnails; Buffer's long-form YouTube posts
   show the description first (that's where the UTM links are).
+- Clip Buffer's YouTube channel takes **1 post a day**: when a montage is
+  scheduled that day, the daily clip's YouTube post is refused (Dec 15: IG
+  only; montages hold Dec 15–19). Don't retry; note it.
 - Strategy Memo sometimes repeats stale items (e.g. the IG_USER_ID secret for
   workflows that are intentionally disabled); ignore those.
