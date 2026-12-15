@@ -175,7 +175,7 @@ huge story behind them (Jensen Huang, 36 countries, 65 outlets).
      a new picture.
   2. *Energetic AI voice:* young, fast, casual, like a 22-year-old news
      TikToker telling a friend; never a newsreader. Kokoro, `--speed 1.25`,
-     voice chosen by the owner (until they pick: `am_adam`). Captions from
+     voice `af_bella` (Bella; owner, 2026-12-15). Captions from
      `vo_check.py`.
 - **Pick the look per story, never captioned photos alone and never a
   static card for more than 2 s:**

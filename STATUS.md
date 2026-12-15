@@ -27,12 +27,18 @@ full context. **Read this after CLAUDE.md, before doing anything.** Update it
 - **Global Aggregate ads v2 (2026-11-27):** 3 a week (Mon/Wed/Fri), 7–15 s,
   question hook, fast text or a young fast casual AI voice, face-off /
   fast-cut footage / POV looks, tone by story, endings A/B tested
-  (`content-mix`). Owner picking the voice from 3 samples (default am_adam).
+  (`content-mix`). Voice: Kokoro `af_bella` (Bella), owner's pick 2026-12-15.
 - **Promo Instagram paused (2026-12-15):** @wadecapitallc got 45 views on 6
   posts (Dec 7–13); YouTube + TikTok carry 98%. Nothing posts there until the
   owner says so; effort goes into POV Shorts (best shape: one real story told
   differently by different outlets). The 5 IG posts scheduled Dec 15–18 were
   moved to Buffer drafts. Clip Instagram @wadecapitalclips keeps posting.
+- **Services outreach paused (2026-12-15):** owner: "a dead market" for
+  pushing AI/website services. No new business first emails or follow-ups
+  (settings.outreach `first_email_categories: []`, `max_followups_per_run: 0`;
+  undo = `["legal","medical"]` and `25`). Educator first emails still go.
+  Lead ingest (Places API (New) fix) and the services/emails/targeting get
+  revisited together later, possibly with more connectors or tools.
 - **One weekly memo (2026-12-15):** only the Strategist's Sunday Strategy
   Memo. Builder + Leads writes its results to its Automation Control Last
   Run Notes instead of a separate "(Builder + Leads)" Weekly Log page.
@@ -188,11 +194,9 @@ full context. **Read this after CLAUDE.md, before doing anything.** Update it
    4 weeks). The code calls **Places API (New)** (`places.googleapis.com/v1`),
    a separate product from the old "Places API": enable that one, allow it on
    the key, billing on, then re-run the Ingest Leads Action.
-1b. Sunday clip montage can't post itself (5 waiting as of Dec 15; titles,
-   descriptions and steps are in the Autopost — Clips page body in Notion): Buffer only takes Shorts, and the
-   YouTube uploader is signed in to @WadeCapital. Owner uploads it to
-   @WadeCapitalClips by hand (link in Automation Control notes), or adds a
-   second YouTube sign-in for the clip channel (2026-11-15).
+1b. Montages: fixed 2026-12-15. Buffer now posts long-form YouTube
+   (`buffer_clips.py`, `"youtube_type": "regularVideo"`), so Clip Studio
+   posts them itself. The 5 that were waiting are scheduled Dec 15–19, 8 PM ET.
 2. Rocket: regain access, then paste the SEO fix prompt; resubmit sitemaps.
 3. Google Business Profile (free) for Wade Capital.
 4. PoolParty accounts + Buffer key + handles.
