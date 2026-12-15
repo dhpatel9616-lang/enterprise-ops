@@ -31,7 +31,7 @@ For up to 10 rows with Status **Wanted** (oldest first), set Researching, then:
 5. Contact email and Personal line both filled: Status **Ready**.
 
 Then, for rows with Status Queued whose Raw Notes show a reply: set
-**Replied** and add a line to the Strategy Memo's owner to-do ("<name>
+**Replied** and add a line to the run notes' owner actions ("<name>
 replied to the podcast invite: answer in Gmail"). Never reply to a guest
 yourself.
 

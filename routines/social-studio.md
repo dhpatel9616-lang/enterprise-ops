@@ -22,7 +22,9 @@ row (Notion → Automation Control) to Error with the reason, and stop.
    its rhythm table and story series), following content-mix and, above
    all, the campaign's **Round 4** rules (owner, 2026-11-04: funny and
    relatable, never preachy or AI-looking; its five formats, at least two
-   different ones a week; Instagram every day). Story ads are narrated
+   different ones a week). **Instagram @wadecapitallc is paused** (owner,
+   2026-12-15: 45 views on 6 posts in a week; YouTube and TikTok carry 98%):
+   post nothing there until the owner turns it back on. Story ads are narrated
    (hook → setup → turn → payoff → CTA);
    **provocative first** (the campaign's order: the most charged real story
    leads; rule 1 makes it a draft, never a reason to pick a blander one).
@@ -65,8 +67,10 @@ row (Notion → Automation Control) to Error with the reason, and stop.
    Captions follow Round 4: one punchy line, the product's link + "link in
    bio", a fun one-word question, 3–5 hashtags, no AI disclaimer text (set
    the platform AI flag only if realistic AI imagery is used).
-2a. **Daily POV memes** (campaign file, Round 4): five more 7–12 s posts,
-   one per weekday, TikTok 12:30 PM and YouTube Shorts 1:00 PM ET
+2a. **Daily POV memes** (campaign file, Round 4; owner, 2026-12-15: our
+   main bet, so make these first and best): five more 7–12 s posts, one per
+   weekday, leaning on the best shape so far, one real story told
+   differently by different outlets (the Dec 7–13 top post), TikTok 12:30 PM and YouTube Shorts 1:00 PM ET
    (`studio/text_reel.py`, real footage or screenshots, no voice).
 2b. **PoolParty hype** (campaign file → PoolParty hype): three posts for
    Mon, Wed and Fri on PoolParty's own accounts, via
@@ -75,8 +79,8 @@ row (Notion → Automation Control) to Error with the reason, and stop.
    PoolParty to the Sovereign accounts or the clip accounts.
 3. Public link with `python3 studio/upload_video.py`. Schedule each ad on
    its own day at an **exact time** (`mode: customScheduled` + `dueAt`,
-   America/New_York): Instagram 12:00 PM, YouTube Shorts 3:00 PM, TikTok
-   7:30 PM. Never `addToQueue` (it piles posts onto the next open slots).
+   America/New_York): YouTube Shorts 3:00 PM, TikTok 7:30 PM (Instagram
+   paused). Never `addToQueue` (it piles posts onto the next open slots).
    Before scheduling, list what's already scheduled and use the next free
    days.
    **Higgsfield hard cap: $2.00 per run** (Social Studio runs once a week and
@@ -86,9 +90,9 @@ row (Notion → Automation Control) to Error with the reason, and stop.
    free footage or a card instead. Put the run's total in the run notes and
    the cost log.
    **Buffer guard:** only Buffer organization `6ab6c71cddecb7a5c80b918f` and
-   only its channels `6ab6cac8ea19ca0bdeea0fba` (Instagram @wadecapitallc),
-   `6ab6caf4ea19ca0bdeea114e` (TikTok @wadethesovereign) and
-   `6ab6d22fea19ca0bdeea4810` (YouTube @WadeCapital). Never post to any other
+   only its channels `6ab6caf4ea19ca0bdeea114e` (TikTok @wadethesovereign) and
+   `6ab6d22fea19ca0bdeea4810` (YouTube @WadeCapital). Instagram
+   `6ab6cac8ea19ca0bdeea0fba` is paused (owner, 2026-12-15). Never post to any other
    organization or channel (the clip accounts), and never post clips here.
 4. Draft only the most sensitive posts (CLAUDE.md rule 1: alleged crimes or
    sexual violence against identifiable people or a victim at the center, a

@@ -1,4 +1,4 @@
-# Where everything stands (handoff, 2026-11-10; updated 2026-11-12)
+# Where everything stands (handoff, 2026-11-10; updated 2026-12-15)
 
 Written at the end of a long working session so a fresh session starts with
 full context. **Read this after CLAUDE.md, before doing anything.** Update it
@@ -28,6 +28,14 @@ full context. **Read this after CLAUDE.md, before doing anything.** Update it
   question hook, fast text or a young fast casual AI voice, face-off /
   fast-cut footage / POV looks, tone by story, endings A/B tested
   (`content-mix`). Owner picking the voice from 3 samples (default am_adam).
+- **Promo Instagram paused (2026-12-15):** @wadecapitallc got 45 views on 6
+  posts (Dec 7–13); YouTube + TikTok carry 98%. Nothing posts there until the
+  owner says so; effort goes into POV Shorts (best shape: one real story told
+  differently by different outlets). The 5 IG posts scheduled Dec 15–18 were
+  moved to Buffer drafts. Clip Instagram @wadecapitalclips keeps posting.
+- **One weekly memo (2026-12-15):** only the Strategist's Sunday Strategy
+  Memo. Builder + Leads writes its results to its Automation Control Last
+  Run Notes instead of a separate "(Builder + Leads)" Weekly Log page.
 - **Clips: archive recordings with photos (2026-11-17):** 2–3 a week, old
   phone calls/speeches over photos (`clip_reel.py --photos`, `find_footage
   --source archive-audio / photos`).
@@ -176,7 +184,12 @@ full context. **Read this after CLAUDE.md, before doing anything.** Update it
    Essay 2 ("The Gilded Age Is Back", `2026-11-24-gilded-age`) also Ready to
    Record (written 2026-11-17). As of Nov 17 essay 1 was not yet recorded.
 1. Connect TikTok @wade.clips3 in the clip Buffer account.
-1b. Sunday clip montage can't post itself: Buffer only takes Shorts, and the
+0b. **Lead ingest broken since mid-Nov** (Google Places 403, 0 new leads for
+   4 weeks). The code calls **Places API (New)** (`places.googleapis.com/v1`),
+   a separate product from the old "Places API": enable that one, allow it on
+   the key, billing on, then re-run the Ingest Leads Action.
+1b. Sunday clip montage can't post itself (5 waiting as of Dec 15; titles,
+   descriptions and steps are in the Autopost — Clips page body in Notion): Buffer only takes Shorts, and the
    YouTube uploader is signed in to @WadeCapital. Owner uploads it to
    @WadeCapitalClips by hand (link in Automation Control notes), or adds a
    second YouTube sign-in for the clip channel (2026-11-15).

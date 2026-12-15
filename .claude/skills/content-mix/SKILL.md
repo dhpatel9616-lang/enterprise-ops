@@ -76,8 +76,9 @@ cut from it like Robot's.
 
 ## Weekly short-form slate
 The launch campaign (`campaigns/launch-campaign.md`) sets the week: five ads
-Mon–Fri: The Global Aggregate Mon/Wed/Fri, The Sovereign Tue/Thu (owner, 2026-11-27), each on Instagram
-Reels, TikTok and YouTube Shorts, plus Robot's Short on Sunday. PoolParty
+Mon–Fri: The Global Aggregate Mon/Wed/Fri, The Sovereign Tue/Thu (owner, 2026-11-27), each on TikTok and
+YouTube Shorts (promo Instagram paused, owner, 2026-12-15: 45 views on 6
+posts; POV Shorts get the effort instead), plus Robot's Short on Sunday. PoolParty
 joins after launch; clipping ads when a source exists.
 
 **Rule 1 means draft, not skip, and only for the most sensitive posts**

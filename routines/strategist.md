@@ -12,6 +12,10 @@ the top level of the Command Center), then email it to dhpatel9616@gmail.com
    - Outreach, last 7 days, from Supabase via ENTERPRISE_SUPABASE_URL /
      ENTERPRISE_SUPABASE_SERVICE_KEY (REST, read only; or the Supabase connector on project skakrtljfaeopfqigyww): leads added, first
      emails, follow-ups, replies, bounces, AI calls and outcomes, call spend.
+   - Builder + Leads: read its Last Run Notes in Notion → Automation Control
+     (build result, failed Actions, podcast-guest and educator replies,
+     owner actions) and fold them in here and in the owner to-do. It no
+     longer writes its own memo (owner, 2026-12-15): this is the only one.
    - Social: posts published and their metrics (Buffer); then do the "Learn and
      adjust" step in campaigns/launch-campaign.md (top 2 posts, what to lean into).
    - YouTube: episodes published this week (Notion Scripts with links).

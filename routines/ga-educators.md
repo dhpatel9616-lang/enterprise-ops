@@ -27,7 +27,7 @@ never SQL mode. Rows with Status **Ready** are emailed automatically
      check where a story comes from").
    - Both filled: Status **Ready**.
 3. Queued rows whose Raw Notes show a reply: set **Replied** and add a line to
-   the Strategy Memo's owner to-do ("<name> replied about The Global
+   the run notes' owner actions ("<name> replied about The Global
    Aggregate: answer in Gmail"). Never reply yourself.
 
 Report in the memo: rows added, Ready, Needs owner, No contact found, replies.
