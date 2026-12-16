@@ -32,17 +32,23 @@ def caption_lines(video, words_per_line=5):
     return chunk_words([(w.start, w.end, w.word) for s in segs for w in (s.words or [])], words_per_line)
 
 
-def chunk_words(words, words_per_line=5):
-    """[(start, end, word)] -> caption lines; a token without a leading space ("10" ",000") joins the word before it."""
+def chunk_words(words, words_per_line=5, max_chars=30):
+    """[(start, end, word)] -> caption lines; a token without a leading space ("10" ",000") joins the word before it.
+    A line ends at words_per_line words or before it passes max_chars (5 long words at 64 px run off a 1080-wide frame)."""
     merged = []
     for st, en, w in words:
         if merged and not w.startswith(" "):
             merged[-1] = (merged[-1][0], en, merged[-1][2] + w)
         else:
             merged.append((st, en, w))
+    chunks = []
+    for m in merged:
+        if chunks and len(chunks[-1]) < words_per_line and len("".join(w for _, _, w in chunks[-1] + [m]).strip()) <= max_chars:
+            chunks[-1].append(m)
+        else:
+            chunks.append([m])
     lines = []
-    for i in range(0, len(merged), words_per_line):
-        chunk = merged[i:i + words_per_line]
+    for chunk in chunks:
         text = "".join(w for _, _, w in chunk).strip()
         if any(ch.isalpha() for ch in text):  # whisper writes "....." over music and tones
             lines.append((chunk[0][0], chunk[-1][1], text))

@@ -188,6 +188,7 @@ full context. **Read this after CLAUDE.md, before doing anything.** Update it
    4 weeks). The code calls **Places API (New)** (`places.googleapis.com/v1`),
    a separate product from the old "Places API": enable that one, allow it on
    the key, billing on, then re-run the Ingest Leads Action.
+1a. Merge PR #55 (clip captions no longer run off the screen; 2026-12-16).
 1b. Sunday clip montage can't post itself (5 waiting as of Dec 15; titles,
    descriptions and steps are in the Autopost — Clips page body in Notion): Buffer only takes Shorts, and the
    YouTube uploader is signed in to @WadeCapital. Owner uploads it to
